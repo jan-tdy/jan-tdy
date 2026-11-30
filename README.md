@@ -17,7 +17,8 @@ What I am working on right now: A better UX of notifications in Home Assistant.
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=jan-tdy&repo=jan-tdy%2Flinux-print&description_lines_count=2&theme=dark)](https://github.com/jan-tdy/linux-print)
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=jan-tdy&repo=jan-tdy%2Fjapyscope-remote&description_lines_count=2&theme=dark)](https://github.com/jan-tdy/japyscope-remote)
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=jan-tdy&repo=jan-tdy%2Fha-what-happened-card&description_lines_count=2&theme=dark)](https://github.com/jan-tdy/ha-what-happened-card)
-
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=jan-tdy&repo=jan-tdy%2Fccdciel-ha&description_lines_count=2&theme=dark)](https://github.com/jan-tdy/ccdciel-ha)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=jan-tdy&repo=jan-tdy%2Fjadiv-timelapse&description_lines_count=2&theme=dark)](https://github.com/jan-tdy/jadiv-timelapse)
 ![](./profile-3d-contrib/profile-season-animate.svg)
 
 ### 🛠️ Tech & Tools:
